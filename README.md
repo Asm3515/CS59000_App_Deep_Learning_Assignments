@@ -1,2 +1,4 @@
 # CS59000_App_Deep_Learning_Assignments
 Specified Git Repository created to submit assignments for Application of Deep Learning Class at Purdue University by Professor - Chen
+
+<h1>HW1 done on 28th August 2024 at 3:59 PM</h1>
