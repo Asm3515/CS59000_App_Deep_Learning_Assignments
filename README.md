@@ -3,3 +3,4 @@ Specified Git Repository created to submit assignments for Application of Deep L
 
 <h1>HW1 done on 28th August 2024 at 3:59 PM</h1>
 <h1>HW2 done on 11th September 2024 at 12:39 AM</h1>
+<h1>HW3 done on 18th September 2024 at 08:51 PM</h1>
